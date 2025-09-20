@@ -1,0 +1,89 @@
+:root {
+  /* Primary Colors */
+  --red: hsl(0, 78%, 62%);
+  --cyan: hsl(180, 62%, 55%);
+  --orange: hsl(34, 97%, 64%);
+  --blue: hsl(212, 86%, 64%);
+
+  /* Neutral Colors */
+  --grey-500: hsl(234, 12%, 34%);
+  --grey-400: hsl(212, 6%, 44%);
+  --white: hsl(0, 0%, 100%);
+}
+body {
+  font-size: 14px;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 400;
+  background-color: #fafafa;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 120px;
+  margin: 0;
+  height: 100vh;
+}
+.delivery {
+  font-weight: 200;
+  margin-bottom: 0;
+  font-family: 'Poppins';
+  width: 400px;
+  font-size: 30px;
+  text-align: center;
+}
+.power {
+  font-size: 30px;
+  width: 400px;
+  margin-top: 0;
+  margin-bottom: 0;
+  text-align: center;
+}
+.description {
+  font-weight: 400;
+  margin-top: 0;
+  width: 400px;
+  font-size: 10px;
+  text-align: center;
+
+}
+h1 {
+  margin-bottom: 0;
+  font-size: 26px;
+}
+p {
+  color: var(--grey-500);
+}
+.sekce {
+  border-width: 1px;
+  width: 300px;
+  height: auto;
+  background-color: white;
+  margin-bottom: 5px;
+  box-shadow: 0 4px 20px 0 rgba(0, 0, 0, 0.2);
+  padding: 10px;
+  border-radius: 5px;
+
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  grid-template-rows: auto auto;
+  gap: 20px;
+  align-items: center;
+  justify-items: center;
+  max-width: 100%;
+}
+.flex {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.sekce {
+  position: relative;
+  padding-bottom: 50px;
+  max-width: 100%;
+}
+.icons{
+  position: absolute;
+  right: 0;
+  bottom: 0;
+}
